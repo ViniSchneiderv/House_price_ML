@@ -1,26 +1,26 @@
 # 🏡 House Price Prediction
 
-## 📌 Sobre o projeto
-Este projeto utiliza Machine Learning para prever o preço de casas com base em características como tamanho e número de quartos.
+## 📌 About the Project
+This project uses Machine Learning to predict house prices based on features such as size and number of bedrooms.
 
 ## 📊 Dataset
-Dataset obtido no Kaggle.
+Dataset obtained from Kaggle.
 
-## 🛠️ Tecnologias utilizadas
+## 🛠️Technologies Used
 - Python
 - Pandas
 - NumPy
 - scikit-learn
 - Matplotlib
 
-## 🔍 Etapas do projeto
-- Análise exploratória de dados (EDA)
-- Limpeza de dados
-- Treinamento de modelo de regressão
-- Avaliação de desempenho
+## 🔍 Project Steps
+- Exploratory Data Analysis (EDA)
+- Data Cleaning
+- Regression Model Training
+- Performance Evaluation
 
-## 📈 Resultados
-O modelo apresentou um R² de R²: 0.6185366890199788.
+## 📈 Results
+The model achieved an R² score of 0.6185366890199788.
 
-## 🚀 Objetivo
-Desenvolver habilidades práticas em Data Science e Machine Learning, aplicando técnicas reais em um dataset do mundo real.
+## 🚀 Objective 
+To develop practical skills in Data Science and Machine Learning by applying real-world techniques to a real-world dataset.
